@@ -1,0 +1,7 @@
+dataset,rows,missing_values,duplicate_ids,duplicate_texts,empty_texts,label_mismatches,lexical_mismatches,unchanged_from_original,original_overlap,test_overlap,formatting_modified
+nlpaug_clean_500_0,500,0,0,0,0,0,0,0,0,0,500
+nlpaug_clean_500_1,500,0,0,0,0,0,0,0,0,0,500
+nlpaug_clean_500_2,500,0,0,0,0,0,0,0,0,0,500
+nlpaug_clean_1000_0,1000,0,0,0,0,0,0,0,0,0,1000
+nlpaug_clean_1000_1,1000,0,0,0,0,0,0,0,0,0,1000
+nlpaug_clean_1000_2,1000,0,0,0,0,0,0,0,0,0,1000

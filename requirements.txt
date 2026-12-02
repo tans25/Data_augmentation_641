@@ -11,3 +11,4 @@ transformers==4.57.1
 sentencepiece
 sacremoses
 nlpaug==1.1.11
+rapidfuzz

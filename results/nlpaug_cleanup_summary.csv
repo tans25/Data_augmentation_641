@@ -1,0 +1,7 @@
+dataset,total_rows,modified_rows,unmodified_rows,lexical_mismatch_fallbacks
+nlpaug_clean_500_0,500,500,0,0
+nlpaug_clean_500_1,500,500,0,0
+nlpaug_clean_500_2,500,500,0,0
+nlpaug_clean_1000_0,1000,1000,0,0
+nlpaug_clean_1000_1,1000,1000,0,0
+nlpaug_clean_1000_2,1000,1000,0,0
