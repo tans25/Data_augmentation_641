@@ -115,9 +115,10 @@ python src/run_distilbert.py --summarize                       # only rebuild su
 
 `distilbert_runs.csv` is appended to on every run. If a run is repeated with `--overwrite`, keep the last row per method/size/seed. The summary tables are always rebuilt from the prediction files.
 
-## Notes for the report
+## Results
 
-- Expected baseline accuracy is roughly 83–88% at 500–1000 training reviews, compared with about 80–83% for TF-IDF + LR.
-- `nlpaug` and `nlpaug_clean` gave identical LR results. For an uncased tokenizer, the cleanup changes only spacing and contractions, so DistilBERT results for the two may also be very close.
-- Roughly 40% of test reviews are longer than 256 tokens (estimated from word counts), and only their first 256 tokens are used. This applies equally to every condition.
-- The pipeline was tested end to end (training, prediction, output format, resume, determinism) with a small randomly initialised model on CPU. The reported numbers must come from the Colab GPU runs.
+Results, significance tests and findings are in [`DISTILBERT_RESULTS.md`](DISTILBERT_RESULTS.md). To recompute the significance tests:
+
+```bash
+python src/rq2_stats.py        # writes results/rq2_stats.csv
+```
