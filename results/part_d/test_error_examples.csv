@@ -1,0 +1,17 @@
+model,size,seed,method,reference,transition,true_label,id,reference_prediction,method_prediction,reference_p_positive,method_p_positive,tags,observation
+lr,500,0,eda,none,fixed,0,test_11614,1,0,0.50606239,0.48638062,mixed_sentiment;comparison,"Praises the actor in another film, but strongly criticizes this film and ends by calling it junk."
+lr,500,0,eda,none,fixed,1,test_23707,0,1,0.49660374,0.50612480,mixed_sentiment;negation,Opens with disappointment about the story and ends by praising the filmmaking and use of silence.
+lr,500,0,eda,none,broken,0,test_8293,0,1,0.49992260,0.50204351,sarcasm;comparison,An apparently favorable comparison to a comedy is used to ridicule this non-comedy.
+lr,500,0,eda,none,broken,1,test_17423,1,0,0.51715890,0.49415483,clear_praise,"Repeated praise, a request to find the video and an explicit 10/10 establish a positive review."
+lr,500,0,nlpaug,dup,fixed,0,test_10294,1,0,0.50359124,0.49976082,sarcasm;negation,"The closing apparent praise reverses at «NOT», following an explicit complaint about cinematography and plot."
+lr,500,0,nlpaug,dup,fixed,1,test_21747,0,1,0.49668590,0.50465710,mixed_sentiment;aspect_contrast,Recommends the film while spending the closing sentences criticizing its subtitles.
+lr,500,0,nlpaug,dup,broken,0,test_3149,0,1,0.49377159,0.50221433,mixed_sentiment;comparison,"Praises another film and the opening minutes, then calls the remainder pretentious and disappointing."
+lr,500,0,nlpaug,dup,broken,1,test_15436,1,0,0.50017989,0.49999921,mixed_sentiment;ambiguous_tone,"Opens by crediting the film for provoking thought, then describes discomfort and disappointment in the ending. The overall tone is ambiguous even with a positive IMDb label."
+distilbert,500,0,eda,none,fixed,0,test_10041,1,0,0.60734302,0.22627032,mixed_sentiment;comparison,The review praises another war film in a contrast and explicitly recommends skipping the film under review.
+distilbert,500,0,eda,none,fixed,1,test_22295,0,1,0.19915219,0.64640445,negation;mild_praise,Starts with a negated negative description and proceeds to defend the acting and simple horror plot.
+distilbert,500,0,eda,none,broken,0,test_7553,0,1,0.36223567,0.82921559,sarcasm,The claim that the dialogue was inspiring is a setup for an insult. The review ends with a clear negative verdict.
+distilbert,500,0,eda,none,broken,1,test_15752,1,0,0.70400751,0.09756223,mixed_sentiment;concession,Concedes production shortcomings and praises the film's entertainment value and depiction of Black cowboys.
+distilbert,500,0,nlpaug,dup,fixed,0,test_6910,1,0,0.52288747,0.34723267,mixed_sentiment;aspect_contrast,Praises the premise and some songs but says character development failed and the music grew repetitive.
+distilbert,500,0,nlpaug,dup,fixed,1,test_23150,0,1,0.47660249,0.64500815,mixed_sentiment;comparison,Discusses a different Best Picture contender and an unlikeable character but praises the acting and grades this film B.
+distilbert,500,0,nlpaug,dup,broken,0,test_5123,0,1,0.15222120,0.53820205,mixed_sentiment;concession,The reviewer likes the star in general but describes this adaptation as uninspired and restricts their recommendation.
+distilbert,500,0,nlpaug,dup,broken,1,test_21972,1,0,0.56667805,0.46172205,negation;clear_praise,"Opens by disclaiming an interest in football, then repeatedly praises the comedy as exceptionally funny."

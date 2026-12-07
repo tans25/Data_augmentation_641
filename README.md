@@ -122,3 +122,7 @@ Results, significance tests and findings are in [`DISTILBERT_RESULTS.md`](DISTIL
 ```bash
 python src/rq2_stats.py        # writes results/rq2_stats.csv
 ```
+
+## Step D analysis
+
+Run `python src/part_d_analysis.py` to regenerate the metric tables, 95% bootstrap intervals, confusion matrices, figures, and paper comparison from the saved predictions. See [the Part D outputs](results/part_d/README.md) for the file index, comparison notes, and tagged error examples.
